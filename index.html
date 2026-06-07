@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ember & Ash — A luxury fine dining restaurant where fire meets flavor. Experience culinary artistry in the heart of the city. Reserve your table today." />
+  <meta name="keywords" content="fine dining, luxury restaurant, gourmet food, ember ash restaurant, chef's table, reservations" />
+  <title>Ember &amp; Ash | Fine Dining Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Ember <em>&amp;</em> Ash</span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#reserve" class="btn-reserve nav-btn">Reserve a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        Est. 2019 · Award-Winning Cuisine
+        <span class="eyebrow-line"></span>
+      </p>
+      <h1 class="hero-title">
+        Where Fire<br />
+        <em>Meets</em> Flavor
+      </h1>
+      <p class="hero-subtitle">
+        An unforgettable culinary journey crafted by<br />
+        world-renowned Chef Ariana Voss
+      </p>
+      <div class="hero-cta">
+        <a href="#reserve" class="btn-primary" id="hero-reserve-btn">Reserve Your Table</a>
+        <a href="#menu" class="btn-ghost" id="hero-menu-btn">
+          <span class="btn-ghost-icon">▶</span> Explore Menu
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">12+</span>
+          <span class="stat-label">Awards Won</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">Guest Satisfaction</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">5★</span>
+          <span class="stat-label">Michelin Rated</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-frame">
+      <div class="hero-image-glow"></div>
+      <img src="hero_dish.png" alt="Signature Wagyu dish at Ember and Ash restaurant" class="hero-image" />
+      <div class="hero-badge">
+        <span class="badge-icon">⭐</span>
+        <span class="badge-text">Michelin<br/>Star 2024</span>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <div class="about-image-side">
+        <div class="about-img-wrapper">
+          <img src="restaurant_interior.png" alt="Elegant interior of Ember and Ash restaurant" class="about-img" />
+          <div class="about-img-badge">
+            <div class="badge-ring"></div>
+            <p>"A symphony<br/>of senses"</p>
+            <span>— Forbes Magazine</span>
+          </div>
+        </div>
+        <div class="about-accent-box">
+          <span class="accent-num">7</span>
+          <span class="accent-label">Courses<br/>Tasting Menu</span>
+        </div>
+      </div>
+      <div class="about-text-side">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title">Crafted with<br /><em>Passion &amp; Precision</em></h2>
+        <p class="about-para">
+          Ember &amp; Ash was born from a singular vision — to transform dining into a ritual. 
+          Chef Ariana Voss, trained across the kitchens of Paris, Tokyo, and New York, 
+          returned to craft a menu that speaks in fire and whispers in smoke.
+        </p>
+        <p class="about-para">
+          Every ingredient is sourced within 200 miles. Every dish tells a story. 
+          Every evening at our table becomes a memory that lingers long after the last sip.
+        </p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <span class="pillar-icon">🌿</span>
+            <div>
+              <strong>Farm to Flame</strong>
+              <p>Locally sourced, seasonally curated ingredients</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">🔥</span>
+            <div>
+              <strong>Open Fire Cooking</strong>
+              <p>Ancient techniques meet modern artistry</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">🍷</span>
+            <div>
+              <strong>Curated Wine Cellar</strong>
+              <p>500+ labels from 30 countries</p>
+            </div>
+          </div>
+        </div>
+        <a href="#reserve" class="btn-primary">Experience It Tonight</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU SECTION ========== -->
+  <section class="menu" id="menu">
+    <div class="menu-header">
+      <p class="section-eyebrow">Signature Selection</p>
+      <h2 class="section-title">Our <em>Menu</em></h2>
+      <p class="menu-intro">Each dish is a masterpiece — conceived in imagination and perfected in flame.</p>
+    </div>
+    <div class="menu-tabs" id="menu-tabs">
+      <button class="tab-btn active" data-tab="starters" id="tab-starters">Starters</button>
+      <button class="tab-btn" data-tab="mains" id="tab-mains">Main Course</button>
+      <button class="tab-btn" data-tab="desserts" id="tab-desserts">Desserts</button>
+      <button class="tab-btn" data-tab="drinks" id="tab-drinks">Drinks</button>
+    </div>
+
+    <div class="menu-content">
+      <!-- STARTERS -->
+      <div class="tab-panel active" id="panel-starters">
+        <div class="menu-grid">
+          <div class="menu-card featured">
+            <div class="menu-card-image">
+              <img src="menu_appetizer.png" alt="Burrata appetizer starter" />
+              <span class="menu-tag">Chef's Pick</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3>Smoked Burrata</h3>
+                <span class="menu-price">$24</span>
+              </div>
+              <p>Cherry-wood smoked burrata, heirloom tomatoes, basil oil, balsamic pearls, and microgreens</p>
+              <div class="menu-card-footer">
+                <span class="diet-badge veg">🌱 Vegetarian</span>
+                <span class="diet-badge gf">🌾 Gluten Free</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-list-items">
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Truffle Arancini</h4>
+                <p>Black truffle risotto balls, saffron aioli, aged parmesan</p>
+              </div>
+              <span class="menu-price">$18</span>
+            </div>
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Seared Scallops</h4>
+                <p>Pan-seared diver scallops, cauliflower purée, pancetta crisp, caviar</p>
+              </div>
+              <span class="menu-price">$32</span>
+            </div>
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Ember Soup</h4>
+                <p>Roasted red pepper bisque, charred cream, crispy shallots, smoked paprika oil</p>
+              </div>
+              <span class="menu-price">$16</span>
+            </div>
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Duck Liver Parfait</h4>
+                <p>Smooth duck liver, port wine gel, brioche toast, pickled cherries</p>
+              </div>
+              <span class="menu-price">$22</span>
+            </div>
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Flame-Kissed Oysters</h4>
+                <p>Half-dozen oysters, champagne mignonette, hot sauce pearls, micro dill</p>
+              </div>
+              <span class="menu-price">$28</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAINS -->
+      <div class="tab-panel" id="panel-mains">
+        <div class="menu-grid">
+          <div class="menu-card featured">
+            <div class="menu-card-image">
+              <img src="hero_dish.png" alt="Signature Wagyu main course" />
+              <span class="menu-tag">Signature</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3>Ember Wagyu A5</h3>
+                <span class="menu-price">$145</span>
+              </div>
+              <p>Japanese A5 Wagyu, truffle foam, edible gold, bone marrow butter, charred leek, red wine jus</p>
+              <div class="menu-card-footer">
+                <span class="diet-badge">🔥 Chef's Masterpiece</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-list-items">
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Wild Salmon en Croûte</h4>
+                <p>Atlantic salmon wrapped in pastry, dill cream, roasted asparagus, lemon beurre blanc</p>
+              </div>
+              <span class="menu-price">$58</span>
+            </div>
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Rack of Lamb</h4>
+                <p>Herb-crusted lamb, pomme purée, ratatouille, rosemary jus, mint gremolata</p>
+              </div>
+              <span class="menu-price">$72</span>
+            </div>
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Mushroom Risotto</h4>
+                <p>Porcini &amp; cremini risotto, truffle oil, shaved parmesan, chive foam</p>
+              </div>
+              <span class="menu-price">$38</span>
+            </div>
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Coal-Roasted Duck</h4>
+                <p>Slow-roasted duck breast, cherry gastrique, dauphinoise potato, savoy cabbage</p>
+              </div>
+              <span class="menu-price">$64</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DESSERTS -->
+      <div class="tab-panel" id="panel-desserts">
+        <div class="menu-grid">
+          <div class="menu-card featured">
+            <div class="menu-card-image">
+              <img src="menu_dessert.png" alt="Chocolate lava cake dessert" />
+              <span class="menu-tag">Bestseller</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3>Dark Ember Lava Cake</h3>
+                <span class="menu-price">$18</span>
+              </div>
+              <p>70% dark chocolate, molten center, gold leaf, raspberry coulis, vanilla bean ice cream, edible flowers</p>
+              <div class="menu-card-footer">
+                <span class="diet-badge veg">🌱 Vegetarian</span>
+              </div>
+            </div>
+          </div>
+          <div class="menu-list-items">
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Crème Brûlée Trio</h4>
+                <p>Classic vanilla, lavender honey, and espresso — all flame-torched tableside</p>
+              </div>
+              <span class="menu-price">$22</span>
+            </div>
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Ash Pavlova</h4>
+                <p>Charcoal meringue, mango curd, passion fruit, fresh berries, coconut chantilly</p>
+              </div>
+              <span class="menu-price">$16</span>
+            </div>
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Tarte Tatin</h4>
+                <p>Caramelized apple, flaky pastry, Calvados cream, salted caramel ice cream</p>
+              </div>
+              <span class="menu-price">$19</span>
+            </div>
+            <div class="menu-list-item">
+              <div class="menu-item-info">
+                <h4>Cheese Board</h4>
+                <p>Selection of 5 artisan cheeses, honeycomb, walnut, seasonal fruit compote, crackers</p>
+              </div>
+              <span class="menu-price">$28</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DRINKS -->
+      <div class="tab-panel" id="panel-drinks">
+        <div class="drinks-grid">
+          <div class="drink-category">
+            <h3 class="drink-cat-title">🍸 Signature Cocktails</h3>
+            <div class="drink-items">
+              <div class="drink-item">
+                <span class="drink-name">The Ember Old Fashioned</span>
+                <span class="drink-desc">Charred oak whisky, smoked cherry bitters, orange peel, rosemary smoke</span>
+                <span class="drink-price">$22</span>
+              </div>
+              <div class="drink-item">
+                <span class="drink-name">Ash &amp; Gold Sour</span>
+                <span class="drink-desc">Activated charcoal gin, yuzu juice, honey syrup, egg white foam, edible gold</span>
+                <span class="drink-price">$24</span>
+              </div>
+              <div class="drink-item">
+                <span class="drink-name">Rose Inferno</span>
+                <span class="drink-desc">Raspberry vodka, hibiscus syrup, prosecco, chili rim, dried rose petals</span>
+                <span class="drink-price">$20</span>
+              </div>
+            </div>
+          </div>
+          <div class="drink-category">
+            <h3 class="drink-cat-title">🍷 Fine Wines</h3>
+            <div class="drink-items">
+              <div class="drink-item">
+                <span class="drink-name">Barolo 2018 — Giacomo Conterno</span>
+                <span class="drink-desc">Piedmont, Italy — Nebbiolo, dark cherry, tar, rose</span>
+                <span class="drink-price">$95</span>
+              </div>
+              <div class="drink-item">
+                <span class="drink-name">Puligny-Montrachet 2020</span>
+                <span class="drink-desc">Burgundy, France — Chardonnay, mineral, buttered brioche</span>
+                <span class="drink-price">$85</span>
+              </div>
+              <div class="drink-item">
+                <span class="drink-name">Château Pétrus 2016</span>
+                <span class="drink-desc">Pomerol, Bordeaux — Merlot, plum, chocolate, legendary</span>
+                <span class="drink-price">$380</span>
+              </div>
+            </div>
+          </div>
+          <div class="drink-category">
+            <h3 class="drink-cat-title">☕ Hot &amp; Mocktails</h3>
+            <div class="drink-items">
+              <div class="drink-item">
+                <span class="drink-name">Single Origin Espresso</span>
+                <span class="drink-desc">Ethiopian Yirgacheffe, hand-pulled, served with sparkling water</span>
+                <span class="drink-price">$8</span>
+              </div>
+              <div class="drink-item">
+                <span class="drink-name">Ember Sunrise Mocktail</span>
+                <span class="drink-desc">Mango, turmeric, passion fruit, ginger beer, charred citrus</span>
+                <span class="drink-price">$14</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE SECTION ========== -->
+  <section class="experience" id="experience">
+    <div class="experience-inner">
+      <p class="section-eyebrow light">The Ember Experience</p>
+      <h2 class="section-title light">More Than a <em>Meal</em></h2>
+      <div class="experience-cards">
+        <div class="exp-card" id="exp-chefs-table">
+          <div class="exp-card-icon">🍽️</div>
+          <h3>Chef's Table</h3>
+          <p>An intimate 8-seat table in our open kitchen. Watch every dish come alive while Chef Ariana narrates the journey.</p>
+          <a href="#reserve" class="exp-card-link">Book Now →</a>
+        </div>
+        <div class="exp-card highlight" id="exp-tasting">
+          <div class="exp-card-icon">✨</div>
+          <h3>7-Course Tasting</h3>
+          <p>Our signature experience — seven chapters of flavor, each paired with a hand-selected wine from our sommelier.</p>
+          <a href="#reserve" class="exp-card-link">Book Now →</a>
+        </div>
+        <div class="exp-card" id="exp-private">
+          <div class="exp-card-icon">🥂</div>
+          <h3>Private Dining</h3>
+          <p>Host your most important moments in our private dining suite — celebrations, proposals, or business dinners.</p>
+          <a href="#reserve" class="exp-card-link">Book Now →</a>
+        </div>
+        <div class="exp-card" id="exp-wine">
+          <div class="exp-card-icon">🍷</div>
+          <h3>Wine Pairing</h3>
+          <p>Let our sommelier guide you through a curated journey of 500+ labels from the world's greatest vineyards.</p>
+          <a href="#reserve" class="exp-card-link">Book Now →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS SECTION ========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-container">
+      <p class="section-eyebrow">Guest Stories</p>
+      <h2 class="section-title">What Our <em>Guests</em> Say</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"The wagyu was unlike anything I've ever tasted. Chef Ariana's passion is on every plate. Ember &amp; Ash is not just a restaurant — it's a pilgrimage for food lovers."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #c9a84c, #8b5e3c);">S</div>
+            <div>
+              <strong>Sophia Laurent</strong>
+              <span>Food Critic, Bon Appétit</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured-review">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"We celebrated our 10th anniversary here. The private dining experience was beyond perfection — every detail was handled with such care and elegance. We will return every year."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #6b5b95, #a77dc2);">M</div>
+            <div>
+              <strong>Marcus &amp; Elena Holt</strong>
+              <span>Loyal Guests since 2021</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"The 7-course tasting menu took us on a world tour without leaving our seats. The sommelier's pairings were inspired. Easily the best dining experience in the city."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #2c7873, #52ab98);">J</div>
+            <div>
+              <strong>James Thornton</strong>
+              <span>Executive Chef &amp; TV Host</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="press-logos">
+        <span class="press-label">As featured in</span>
+        <div class="logos-row">
+          <span class="press-name">Forbes</span>
+          <span class="press-dot">·</span>
+          <span class="press-name">Bon Appétit</span>
+          <span class="press-dot">·</span>
+          <span class="press-name">The New York Times</span>
+          <span class="press-dot">·</span>
+          <span class="press-name">Condé Nast</span>
+          <span class="press-dot">·</span>
+          <span class="press-name">Michelin Guide</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESERVATION SECTION ========== -->
+  <section class="reserve" id="reserve">
+    <div class="reserve-inner">
+      <div class="reserve-text">
+        <p class="section-eyebrow light">Make a Reservation</p>
+        <h2 class="section-title light">Reserve Your <em>Table</em></h2>
+        <p class="reserve-desc">
+          Secure your evening at Ember &amp; Ash. Tables fill quickly — 
+          we recommend booking at least 2 weeks in advance for weekend dining.
+        </p>
+        <div class="reserve-info">
+          <div class="info-item">
+            <span class="info-icon">🕕</span>
+            <div>
+              <strong>Dinner Hours</strong>
+              <span>Tue – Sun: 6:00 PM – 11:00 PM</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <strong>Location</strong>
+              <span>14 Ashwood Lane, Greenwich Village, NY</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <span>+1 (212) 555-0192</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="reserve-form" id="reserve-form" novalidate>
+        <h3>Book Your Evening</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guest-name">Full Name</label>
+            <input type="text" id="guest-name" name="guest-name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="guest-email">Email Address</label>
+            <input type="email" id="guest-email" name="guest-email" placeholder="you@email.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="reserve-date">Preferred Date</label>
+            <input type="date" id="reserve-date" name="reserve-date" required />
+          </div>
+          <div class="form-group">
+            <label for="reserve-time">Preferred Time</label>
+            <select id="reserve-time" name="reserve-time" required>
+              <option value="">Select a time</option>
+              <option value="18:00">6:00 PM</option>
+              <option value="18:30">6:30 PM</option>
+              <option value="19:00">7:00 PM</option>
+              <option value="19:30">7:30 PM</option>
+              <option value="20:00">8:00 PM</option>
+              <option value="20:30">8:30 PM</option>
+              <option value="21:00">9:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="guest-count">Number of Guests</label>
+            <select id="guest-count" name="guest-count" required>
+              <option value="">Select guests</option>
+              <option value="1">1 Guest</option>
+              <option value="2">2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="7+">7+ Guests (Contact Us)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="dining-exp">Dining Experience</label>
+            <select id="dining-exp" name="dining-exp">
+              <option value="">Standard Dining</option>
+              <option value="tasting">7-Course Tasting Menu</option>
+              <option value="chefs-table">Chef's Table</option>
+              <option value="private">Private Dining Room</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group full-width">
+          <label for="special-req">Special Requests</label>
+          <textarea id="special-req" name="special-req" placeholder="Allergies, dietary requirements, celebrations, or any special requests..." rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn-submit" id="submit-btn">
+          <span class="btn-submit-text">Confirm Reservation</span>
+          <span class="btn-submit-icon">→</span>
+        </button>
+        <p class="form-note">You'll receive a confirmation email within 2 hours. Cancellations accepted up to 24 hours before your reservation.</p>
+        <div class="form-success" id="form-success">
+          <span class="success-icon">✓</span>
+          <strong>Reservation Received!</strong>
+          <p>Thank you! We'll confirm your table within 2 hours. See you soon at Ember &amp; Ash.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="contact">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">Ember <em>&amp;</em> Ash</span>
+        </div>
+        <p class="footer-tagline">Where fire meets flavor.<br />An experience, not just a meal.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram" id="social-instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook" id="social-facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="TripAdvisor" id="social-tripadvisor">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><circle cx="12" cy="12" r="10"/><text x="12" y="16" text-anchor="middle" font-size="10" fill="#1a1208">T</text></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#experience">Experiences</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Experiences</h4>
+        <ul>
+          <li><a href="#reserve">Chef's Table</a></li>
+          <li><a href="#reserve">Tasting Menu</a></li>
+          <li><a href="#reserve">Private Dining</a></li>
+          <li><a href="#reserve">Wine Pairing</a></li>
+          <li><a href="#reserve">Corporate Events</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <h4>Visit Us</h4>
+        <address>
+          <p>14 Ashwood Lane</p>
+          <p>Greenwich Village, NY 10014</p>
+          <p class="footer-hours"><strong>Tue–Sun:</strong> 6PM – 11PM</p>
+          <p><a href="tel:+12125550192">+1 (212) 555-0192</a></p>
+          <p><a href="mailto:hello@emberandash.com">hello@emberandash.com</a></p>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Ember &amp; Ash Restaurant. All rights reserved. | Designed with ♥ for exceptional dining.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <span>·</span>
+        <a href="#">Terms of Service</a>
+        <span>·</span>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
